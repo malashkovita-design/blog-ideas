@@ -1,0 +1,22 @@
+# Зависимости (не нужно хранить в Git)
+node_modules/
+dist/
+dist-ssr/
+
+# Логи
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Файлы окружения
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
